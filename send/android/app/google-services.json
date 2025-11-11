@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "169786458525",
+    "project_id": "send-voice-5d348",
+    "storage_bucket": "send-voice-5d348.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169786458525:android:a5f3f0cd2b8a05a2062f74",
+        "android_client_info": {
+          "package_name": "com.example.send"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9qtdIICzorbc8XEa-KGdLoT-WKm3R4SM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169786458525:android:e732f7243a088f77062f74",
+        "android_client_info": {
+          "package_name": "com.haritha.voicechat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9qtdIICzorbc8XEa-KGdLoT-WKm3R4SM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
